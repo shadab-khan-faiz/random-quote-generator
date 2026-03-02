@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Main Container */
+div {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: 0.3s ease;
+}
+
+div:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* Heading */
+#heading {
+  color: #fff;
+  font-size: 24px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Button */
+#button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #ff7eb3, #ff758c);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+#button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(255, 118, 136, 0.5);
+}
+
+/* Result text */
+p {
+  color: #eee;
+  font-size: 16px;
+}
+
+/* Quote output */
+#result {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1.4;
+  min-height: 60px;
+  transition: 0.3s;
+}
+
+/* Optional animation when quote changes */
+#result.fade {
+  opacity: 0;
+  transform: translateY(10px);
+}
